@@ -27,4 +27,4 @@ Away from work, I listen to music. That is what the record player up there is fo
 
 ### Say hi
 
-I'm looking for an AI Engineer role in Ho Chi Minh City. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/tuong-kiet-4637221b1).
+I'm looking for an AI Engineer role. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/tuong-kiet-4637221b1).
