@@ -11,7 +11,7 @@ handle everything that has to be exact.
 - **Evaluation:** finding out how often a system is wrong, and why
 - **Computer vision** for things that are small, far away or half hidden
 
-My current projects are pinned right below.
+What I'm building now is pinned below. The rest is in [my repositories](https://github.com/tak2k5?tab=repositories&type=source).
 
 ### How I work
 
@@ -27,4 +27,4 @@ Away from work, I listen to music. That is what the record player up there is fo
 
 ### Say hi
 
-I'm looking for an AI Engineer role. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/tuong-kiet-4637221b1).
+I'm looking for an AI Engineer role. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/anh-kiet-tuong-4637221b1).
