@@ -23,7 +23,10 @@ Away from work, I listen to music. That is what the record player up there is fo
 
 ### Tools I reach for
 
-**Agents:** LangChain, RAG, MCP, Copilot Studio · **Models:** PyTorch, scikit-learn, YOLO · **Everyday:** Python, SQL, pytest, Streamlit
+- **LLM agents:** LangGraph, RAG, MCP, Qdrant
+- **Evaluation:** pytest, GitHub Actions, Weights & Biases
+- **Models:** PyTorch, YOLO, LightGBM
+- **Building and shipping:** Python, FastAPI, Docker, Streamlit
 
 ### Say hi
 
