@@ -27,7 +27,8 @@ Away from work, I listen to music. That is what the record player up there is fo
 - **Evaluation:** pytest, GitHub Actions, Weights & Biases
 - **Models:** PyTorch, YOLO, LightGBM
 - **Building and shipping:** Python, FastAPI, Docker, Streamlit
-
+- **AI-assisted coding:** Claude Code
+  
 ### Say hi
 
 I'm looking for an AI Engineer role. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/anh-kiet-tuong-4637221b1).
