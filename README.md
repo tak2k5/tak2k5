@@ -23,7 +23,7 @@ Away from work, I listen to music. That is what the record player up there is fo
 
 ### Tools I reach for
 
-- **LLM agents:** LangGraph, RAG, MCP, Qdrant
+- **LLM agents:** LangGraph, RAG, MCP
 - **Evaluation:** pytest, GitHub Actions, Weights & Biases
 - **Models:** PyTorch, YOLO, LightGBM
 - **Building and shipping:** Python, FastAPI, Docker, Streamlit
