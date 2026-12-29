@@ -1,16 +1,30 @@
-## Hi there 👋
+![Tuong Anh Kiet, AI Engineer. A night in Ho Chi Minh City: someone with headphones writes code, turns around and waves, next to a cat and a record player.](assets/banner.svg)
 
-<!--
-**tak2k5/tak2k5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Kiet, a final-year AI student at FPT University in Ho Chi Minh City.
 
-Here are some ideas to get you started:
+**I build AI you can check, not just believe.** I let the model handle language, and I let plain code
+handle everything that has to be exact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+
+- **LLM agents** that answer with their sources, not only with an answer
+- **Evaluation:** finding out how often a system is wrong, and why
+- **Computer vision** for things that are small, far away or half hidden
+
+My current projects are pinned right below.
+
+### How I work
+
+- **I look for the cause before the fix.** I read the wrong answers one by one before I reach for a bigger model.
+- **I report what didn't work,** and how sure I am of each number.
+- **I write things down,** so someone else can take over without asking me.
+
+Away from work, I listen to music. That is what the record player up there is for.
+
+### Tools I reach for
+
+**Agents:** LangChain, RAG, MCP, Copilot Studio · **Models:** PyTorch, scikit-learn, YOLO · **Everyday:** Python, SQL, pytest, Streamlit
+
+### Say hi
+
+I'm looking for an AI Engineer role in Ho Chi Minh City. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/tuong-kiet-4637221b1).
